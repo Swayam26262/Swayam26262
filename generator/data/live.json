@@ -1,41 +1,11 @@
 {
  "github": {
-  "active_days_last_year": 178,
+  "active_days_last_year": 177,
   "busiest_day": {
    "count": 24,
    "date": "2026-09-12"
   },
   "calendar": [
-   [
-    [
-     "2025-11-23",
-     0
-    ],
-    [
-     "2025-11-24",
-     0
-    ],
-    [
-     "2025-11-25",
-     3
-    ],
-    [
-     "2025-11-26",
-     0
-    ],
-    [
-     "2025-11-27",
-     4
-    ],
-    [
-     "2025-11-28",
-     0
-    ],
-    [
-     "2025-11-29",
-     5
-    ]
-   ],
    [
     [
      "2025-11-30",
@@ -1595,15 +1565,21 @@
      "2026-11-28",
      1
     ]
+   ],
+   [
+    [
+     "2026-11-29",
+     0
+    ]
    ]
   ],
   "commits_total": 1033,
   "commits_year": 515,
   "contributed_to": 0,
-  "contributions_last_year": 583,
+  "contributions_last_year": 578,
   "contributions_total": 1066,
   "created_at": "2022-09-06T03:59:44Z",
-  "fetched_at": "2026-11-28T11:56:02+00:00",
+  "fetched_at": "2026-11-29T12:06:26+00:00",
   "followers": 7,
   "following": 9,
   "forks": 1,
@@ -1678,13 +1654,13 @@
    120,
    76,
    76,
-   113,
+   108,
    50
   ]
  },
  "leetcode": {
-  "fetched_at": "2026-11-28T11:56:02+00:00",
-  "ranking": 865428,
+  "fetched_at": "2026-11-29T12:06:26+00:00",
+  "ranking": 865803,
   "solved": {
    "All": 204,
    "Easy": 107,
@@ -1692,10 +1668,10 @@
    "Medium": 79
   },
   "totals": {
-   "All": 4124,
-   "Easy": 978,
-   "Hard": 994,
-   "Medium": 2152
+   "All": 4128,
+   "Easy": 979,
+   "Hard": 995,
+   "Medium": 2154
   },
   "username": "SwayamP"
  }
