@@ -8,36 +8,6 @@
   "calendar": [
    [
     [
-     "2025-11-30",
-     0
-    ],
-    [
-     "2025-12-01",
-     1
-    ],
-    [
-     "2025-12-02",
-     3
-    ],
-    [
-     "2025-12-03",
-     0
-    ],
-    [
-     "2025-12-04",
-     11
-    ],
-    [
-     "2025-12-05",
-     1
-    ],
-    [
-     "2025-12-06",
-     2
-    ]
-   ],
-   [
-    [
      "2025-12-07",
      3
     ],
@@ -1595,40 +1565,46 @@
      "2026-12-05",
      0
     ]
+   ],
+   [
+    [
+     "2026-12-06",
+     2
+    ]
    ]
   ],
-  "commits_total": 1037,
-  "commits_year": 519,
+  "commits_total": 1039,
+  "commits_year": 521,
   "contributed_to": 0,
   "contributions_last_year": 566,
-  "contributions_total": 1070,
+  "contributions_total": 1072,
   "created_at": "2022-09-06T03:59:44Z",
-  "fetched_at": "2026-12-05T12:09:17+00:00",
+  "fetched_at": "2026-12-06T12:06:12+00:00",
   "followers": 7,
   "following": 9,
   "forks": 1,
   "issues": 1,
   "languages": [
    {
-    "bytes": 2842356,
+    "bytes": 2852664,
     "color": "#3178c6",
     "name": "TypeScript",
-    "pct": 68.6,
+    "pct": 69.2,
     "repos": 7
    },
    {
-    "bytes": 652797,
+    "bytes": 580570,
     "color": "#3572A5",
     "name": "Python",
-    "pct": 15.8,
-    "repos": 13
+    "pct": 14.1,
+    "repos": 12
    },
    {
-    "bytes": 487530,
+    "bytes": 529697,
     "color": "#f1e05a",
     "name": "JavaScript",
-    "pct": 11.8,
-    "repos": 13
+    "pct": 12.9,
+    "repos": 14
    },
    {
     "bytes": 87621,
@@ -1665,7 +1641,7 @@
   "pull_requests": 2,
   "stars": 5,
   "streak": {
-   "current": 0,
+   "current": 1,
    "longest": 21,
    "longest_range": [
     "2025-12-23",
@@ -1678,13 +1654,13 @@
    124,
    65,
    75,
-   108,
-   50
+   106,
+   52
   ]
  },
  "leetcode": {
-  "fetched_at": "2026-12-05T12:09:17+00:00",
-  "ranking": 868195,
+  "fetched_at": "2026-12-06T12:06:12+00:00",
+  "ranking": 868611,
   "solved": {
    "All": 204,
    "Easy": 106,
@@ -1692,10 +1668,10 @@
    "Medium": 80
   },
   "totals": {
-   "All": 4129,
-   "Easy": 978,
-   "Hard": 996,
-   "Medium": 2155
+   "All": 4137,
+   "Easy": 979,
+   "Hard": 998,
+   "Medium": 2160
   },
   "username": "SwayamP"
  }
