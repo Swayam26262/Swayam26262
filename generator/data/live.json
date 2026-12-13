@@ -1,41 +1,11 @@
 {
  "github": {
-  "active_days_last_year": 177,
+  "active_days_last_year": 178,
   "busiest_day": {
    "count": 24,
    "date": "2026-09-12"
   },
   "calendar": [
-   [
-    [
-     "2025-12-07",
-     3
-    ],
-    [
-     "2025-12-08",
-     0
-    ],
-    [
-     "2025-12-09",
-     0
-    ],
-    [
-     "2025-12-10",
-     0
-    ],
-    [
-     "2025-12-11",
-     3
-    ],
-    [
-     "2025-12-12",
-     5
-    ],
-    [
-     "2025-12-13",
-     0
-    ]
-   ],
    [
     [
      "2025-12-14",
@@ -1595,15 +1565,21 @@
      "2026-12-12",
      2
     ]
+   ],
+   [
+    [
+     "2026-12-13",
+     2
+    ]
    ]
   ],
-  "commits_total": 1056,
-  "commits_year": 538,
+  "commits_total": 1058,
+  "commits_year": 540,
   "contributed_to": 0,
-  "contributions_last_year": 572,
-  "contributions_total": 1089,
+  "contributions_last_year": 574,
+  "contributions_total": 1091,
   "created_at": "2022-09-06T03:59:44Z",
-  "fetched_at": "2026-12-12T18:27:05+00:00",
+  "fetched_at": "2026-12-13T17:56:05+00:00",
   "followers": 7,
   "following": 9,
   "forks": 1,
@@ -1613,36 +1589,36 @@
     "bytes": 2852664,
     "color": "#3178c6",
     "name": "TypeScript",
-    "pct": 67.5,
+    "pct": 65.9,
     "repos": 7
    },
    {
-    "bytes": 646542,
-    "color": "#3572A5",
-    "name": "Python",
-    "pct": 15.3,
-    "repos": 13
-   },
-   {
-    "bytes": 569200,
+    "bytes": 733524,
     "color": "#f1e05a",
     "name": "JavaScript",
-    "pct": 13.5,
+    "pct": 17.0,
     "repos": 14
    },
    {
-    "bytes": 87621,
+    "bytes": 580570,
+    "color": "#3572A5",
+    "name": "Python",
+    "pct": 13.4,
+    "repos": 12
+   },
+   {
+    "bytes": 87830,
     "color": "#e34c26",
     "name": "HTML",
-    "pct": 2.1,
+    "pct": 2.0,
     "repos": 10
    },
    {
-    "bytes": 61565,
+    "bytes": 61620,
     "color": "#663399",
     "name": "CSS",
-    "pct": 1.5,
-    "repos": 13
+    "pct": 1.4,
+    "repos": 14
    },
    {
     "bytes": 5482,
@@ -1665,7 +1641,7 @@
   "pull_requests": 2,
   "stars": 5,
   "streak": {
-   "current": 7,
+   "current": 8,
    "longest": 21,
    "longest_range": [
     "2025-12-23",
@@ -1679,12 +1655,12 @@
    68,
    73,
    108,
-   49
+   51
   ]
  },
  "leetcode": {
-  "fetched_at": "2026-12-12T18:27:05+00:00",
-  "ranking": 871249,
+  "fetched_at": "2026-12-13T17:56:05+00:00",
+  "ranking": 871657,
   "solved": {
    "All": 204,
    "Easy": 106,
@@ -1692,10 +1668,10 @@
    "Medium": 80
   },
   "totals": {
-   "All": 4138,
-   "Easy": 979,
-   "Hard": 999,
-   "Medium": 2160
+   "All": 4142,
+   "Easy": 980,
+   "Hard": 1000,
+   "Medium": 2162
   },
   "username": "SwayamP"
  }
