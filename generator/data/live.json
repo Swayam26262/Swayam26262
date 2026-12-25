@@ -1,6 +1,6 @@
 {
  "github": {
-  "active_days_last_year": 177,
+  "active_days_last_year": 176,
   "busiest_day": {
    "count": 24,
    "date": "2026-09-12"
@@ -1586,16 +1586,20 @@
     [
      "2026-12-24",
      0
+    ],
+    [
+     "2026-12-25",
+     0
     ]
    ]
   ],
   "commits_total": 1070,
   "commits_year": 552,
   "contributed_to": 0,
-  "contributions_last_year": 575,
+  "contributions_last_year": 571,
   "contributions_total": 1103,
   "created_at": "2022-09-06T03:59:44Z",
-  "fetched_at": "2026-12-24T10:34:58+00:00",
+  "fetched_at": "2026-12-25T10:43:48+00:00",
   "followers": 7,
   "following": 9,
   "forks": 1,
@@ -1657,7 +1661,7 @@
   "pull_requests": 2,
   "stars": 5,
   "streak": {
-   "current": 1,
+   "current": 0,
    "longest": 21,
    "longest_range": [
     "2025-12-23",
@@ -1668,20 +1672,20 @@
    79,
    65,
    131,
-   72,
+   68,
    72,
    108,
    48
   ]
  },
  "leetcode": {
-  "fetched_at": "2026-12-24T10:34:58+00:00",
-  "ranking": 851041,
+  "fetched_at": "2026-12-25T10:43:48+00:00",
+  "ranking": 827461,
   "solved": {
-   "All": 209,
-   "Easy": 109,
+   "All": 214,
+   "Easy": 112,
    "Hard": 18,
-   "Medium": 82
+   "Medium": 84
   },
   "totals": {
    "All": 4152,
